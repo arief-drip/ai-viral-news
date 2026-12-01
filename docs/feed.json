@@ -1,6 +1,127 @@
 [
   {
+    "id": "rss-MIT Tech Review AI-0",
+    "title": "Securing the enterprise with AI detection and response",
+    "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "source_link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "engagement": "\ud83d\udce1 MIT Tech Review AI",
+    "source": "MIT Tech Review AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T13:00:00+00:00"
+  },
+  {
+    "id": "hn-50713966",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "description": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "source_link": "https://news.ycombinator.com/item?id=50713966",
+    "engagement": "\ud83d\udc4d 64",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T12:13:00+00:00"
+  },
+  {
+    "id": "rss-MIT Tech Review AI-1",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "source_link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "engagement": "\ud83d\udce1 MIT Tech Review AI",
+    "source": "MIT Tech Review AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T12:00:00+00:00"
+  },
+  {
+    "id": "rss-MIT Tech Review AI-2",
+    "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+    "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d breakthrough in encryption, will come as something of a relief to those who&#8230;",
+    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "source_link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "engagement": "\ud83d\udce1 MIT Tech Review AI",
+    "source": "MIT Tech Review AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T10:25:16+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-0",
+    "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
+    "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "source_link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T08:30:00+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "source_link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T08:00:00+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-0",
+    "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+    "description": "<p>DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/\">DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+    "source_link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T07:23:55+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
+    "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+    "description": "<p>Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/\">Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code</a> appeared first on <a href=\"https://www.marktechpost.com...",
+    "link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+    "source_link": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-01T06:15:49+00:00"
+  },
+  {
+    "id": "hn-50707490",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "description": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "link": "https://bel.belfortlabs.com/",
+    "source_link": "https://news.ycombinator.com/item?id=50707490",
+    "engagement": "\ud83d\udc4d 212",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-11-30T22:27:19+00:00"
+  },
+  {
     "id": "rss-Ars Technica AI-0",
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "description": "\n                        Platform review process can't keep up with \"the recent substantial increase in games.\"\n                    ",
+    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "source_link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-11-30T22:19:21+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-2",
+    "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+    "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source_link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-11-30T21:17:40+00:00"
+  },
+  {
+    "id": "rss-Ars Technica AI-1",
     "title": "Amazon takes another shot at productivity software, this time with AI agents",
     "description": "\n                        AI agents can make edits, leave comments on documents, spreadsheets, presentations. \n                    ",
     "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
@@ -11,7 +132,7 @@
     "published": "2026-11-30T20:13:36+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-3",
     "title": "OpenAI\u2019s latest model cracked a  historical mystery. That\u2019s a warning for the future.",
     "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook. ",
     "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
@@ -22,9 +143,20 @@
     "published": "2026-11-30T20:09:28+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-0",
+    "id": "hn-50705136",
+    "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+    "description": "CrowdGPT \u2013 A Collaboratively Trained AI",
+    "link": "https://www.crowdgpt.net/",
+    "source_link": "https://news.ycombinator.com/item?id=50705136",
+    "engagement": "\ud83d\udc4d 512",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-11-30T19:48:01+00:00"
+  },
+  {
+    "id": "rss-MIT Tech Review AI-3",
     "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
     "source_link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
     "engagement": "\ud83d\udce1 MIT Tech Review AI",
@@ -38,24 +170,13 @@
     "description": "DoorDash reduced LLM search costs by 98% without losing accuracy",
     "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
     "source_link": "https://news.ycombinator.com/item?id=50703563",
-    "engagement": "\ud83d\udc4d 103",
+    "engagement": "\ud83d\udc4d 237",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-11-30T18:11:45+00:00"
   },
   {
-    "id": "rss-Ars Technica AI-1",
-    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-    "description": "\n                        And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"\n                    ",
-    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "source_link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "engagement": "\ud83d\udce1 Ars Technica AI",
-    "source": "Ars Technica AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T17:22:08+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-4",
     "title": "New AI-driven chemistry discovery points the way to \u2018alien science\u2019",
     "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
     "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
@@ -66,7 +187,7 @@
     "published": "2026-11-30T17:00:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-5",
     "title": "Google backtracks on controversial AI training policy",
     "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
     "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
@@ -77,7 +198,7 @@
     "published": "2026-11-30T16:44:41+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-1",
+    "id": "rss-MIT Tech Review AI-4",
     "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
     "description": "MIT Technology Review\u00a0Explains:\u00a0Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next.\u00a0You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
     "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
@@ -88,7 +209,7 @@
     "published": "2026-11-30T16:40:30+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-6",
     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
     "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
     "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
@@ -99,7 +220,7 @@
     "published": "2026-11-30T15:59:45+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-7",
     "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
     "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer. ",
     "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
@@ -110,7 +231,7 @@
     "published": "2026-11-30T15:45:19+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-8",
     "title": "Apple strikes deals with news publishers to make Siri AI more useful",
     "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
     "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
@@ -119,28 +240,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-11-30T15:05:53+00:00"
-  },
-  {
-    "id": "rss-Ars Technica AI-2",
-    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-    "description": "\n                        The former AI partners are trading accusations as they prepare to compete in hardware.\n                    ",
-    "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-    "source_link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-    "engagement": "\ud83d\udce1 Ars Technica AI",
-    "source": "Ars Technica AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T14:40:03+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-6",
-    "title": "This startup uses AI to predict building and bridge collapses from space",
-    "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "source_link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T14:23:06+00:00"
   },
   {
     "id": "rss-HuggingFace Blog-0",
@@ -154,17 +253,6 @@
     "published": "2026-11-30T13:56:10+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-7",
-    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-    "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "source_link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T13:47:50+00:00"
-  },
-  {
     "id": "rss-Import AI (Jack Clark)-0",
     "title": "Import AI 483: Google\u2019s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
     "description": "<img width=\"150\" height=\"150\" src=\"https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258-4lVAqV.png?resize=150%2C150&amp;ssl=1\" class=\"attachment-thumbnail size-thumbnail wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://i0.wp.com/jack-clark.net/wp-content/uploads/2026/11/https3A2F2Fsubstack-post-media.s3.amazonaws.com2Fpublic2Fimages2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x...",
@@ -176,18 +264,7 @@
     "published": "2026-11-30T13:31:36+00:00"
   },
   {
-    "id": "hn-50699217",
-    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "description": "I built an LLM where Gemini 4 wrote the initial weights as code",
-    "link": "https://weights-as-code.pages.dev/",
-    "source_link": "https://news.ycombinator.com/item?id=50699217",
-    "engagement": "\ud83d\udc4d 424",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T13:00:19+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-2",
+    "id": "rss-MIT Tech Review AI-5",
     "title": "Greater Zurich: A frontier lab for physical AI",
     "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
     "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
@@ -196,17 +273,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-11-30T13:00:00+00:00"
-  },
-  {
-    "id": "hn-50699057",
-    "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-    "description": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
-    "link": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-    "source_link": "https://news.ycombinator.com/item?id=50699057",
-    "engagement": "\ud83d\udc4d 169",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T12:41:57+00:00"
   },
   {
     "id": "rss-HuggingFace Blog-1",
@@ -220,7 +286,7 @@
     "published": "2026-11-30T11:16:32+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-3",
+    "id": "rss-MIT Tech Review AI-6",
     "title": "AI learns from us. How can we learn from AI?",
     "description": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;",
     "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
@@ -231,7 +297,7 @@
     "published": "2026-11-30T10:00:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-0",
+    "id": "rss-MarkTechPost-2",
     "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
     "description": "<p>Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/\">Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</a> appeared first on <a href=\"https://www.ma...",
     "link": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
@@ -242,7 +308,7 @@
     "published": "2026-11-28T09:45:33+00:00"
   },
   {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-3",
     "title": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in",
     "description": "<p>nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/\">nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
@@ -253,7 +319,7 @@
     "published": "2026-11-27T03:43:35+00:00"
   },
   {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-4",
     "title": "Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano",
     "description": "<p>Sakana AI released Sakana Namazu Small, a 30B-A3B reasoning model built on NVIDIA Nemotron 3 Nano. It averages 60.1 across 25 benchmarks, ahead of the 120B Nemotron 3 Super at 56.2.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/\">Sakana AI Releases Namazu Small, a 30B Model Built on Nemotron 3 Nano</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/",
@@ -275,7 +341,7 @@
     "published": "2026-11-26T11:37:17+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-4",
+    "id": "rss-MIT Tech Review AI-7",
     "title": "AI is straining America\u2019s open records systems",
     "description": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer. During morning office hours at the town hall\u2014a wood-frame structure built as a church in 1858\u2014he also fielded public records requests. Recently, he&#8230;",
     "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
@@ -286,7 +352,7 @@
     "published": "2026-11-25T10:00:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-5",
     "title": "Meet Facebook\u2019s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking",
     "description": "<p>Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/\">Meet Facebook&#8217;s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking</a> appeared first on <a href=\"https://www.marktechpost.com\">...",
     "link": "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
@@ -297,7 +363,7 @@
     "published": "2026-11-24T23:06:17+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-6",
     "title": "OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime",
     "description": "<p>OpenAI and Cisco released Shirudo, a pre-release, BSD-licensed eBPF runtime for Linux. AI agents write signed \"shields\" that block exploit paths on running systems while teams test and roll out real patches.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/\">OpenAI and Cisco Releases Shirudo: An Open-Source Linux Runtime Allowing Agents to Defend Systems Without Downtime</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTe...",
     "link": "https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/",
@@ -308,29 +374,7 @@
     "published": "2026-11-24T14:16:53+00:00"
   },
   {
-    "id": "rss-MarkTechPost-5",
-    "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-    "description": "<p>Anthropic's Claude Ship bundles Code Review, PR Steward and Claude Approvals to review, fix and approve GitHub pull requests. Code Review is GA; the other 2 agents are in public beta for Team and Enterprise.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/\">Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
-    "source_link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-24T00:02:39+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-6",
-    "title": "Z AI Releases GLM-5.4: A 750B Loop Transformer That Runs 28 Layers Twice",
-    "description": "<p>Z.ai released GLM-5.4, its first Loop Transformer flagship. The 750B-scale model runs 28 GLM-5 layers twice for deeper reasoning, with API access and open weights planned after safety work.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/\">Z AI Releases GLM-5.4: A 750B Loop Transformer That Runs 28 Layers Twice</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/",
-    "source_link": "https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-23T19:11:40+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-5",
+    "id": "rss-MIT Tech Review AI-8",
     "title": "A legendary philosopher isn\u2019t buying Anthropic\u2019s consciousness argument",
     "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given \u201cthe way we approach model sentience and moral&#8230;",
     "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
@@ -352,7 +396,7 @@
     "published": "2026-11-23T14:11:17+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-6",
+    "id": "rss-MIT Tech Review AI-9",
     "title": "The most misunderstood graph in AI just got a major update",
     "description": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory\u2014but it also indicates that models aren\u2019t quite as good at tasks that require judgment as they are at coding.\u00a0 The report is an update to the organization\u2019s time horizon plot, which was widely&#8230;",
     "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
@@ -361,28 +405,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-11-20T18:15:15+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-7",
-    "title": "The AI Hype Index: AI is everywhere",
-    "description": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone\u2019s rooms. Go to the supermarket, and&#8230;",
-    "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-    "source_link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-    "engagement": "\ud83d\udce1 MIT Tech Review AI",
-    "source": "MIT Tech Review AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-18T14:42:44+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-8",
-    "title": "This smell startup says its AI nose is as good as a human\u2019s",
-    "description": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes\u2014\u201cnutty,\u201d \u201cpeachy,\u201d \u201cmarine\u201d\u2014are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world\u2019s first foundation&#8230;",
-    "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-    "source_link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-    "engagement": "\ud83d\udce1 MIT Tech Review AI",
-    "source": "MIT Tech Review AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-18T10:20:30+00:00"
   },
   {
     "id": "rss-Import AI (Jack Clark)-2",
