@@ -1,6 +1,94 @@
 [
   {
+    "id": "rss-Ars Technica AI-0",
+    "title": "Ars Live: How to make sure AI benefits society",
+    "description": "\n                        Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.\n                    ",
+    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "source_link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T19:48:39+00:00"
+  },
+  {
+    "id": "hn-50764475",
+    "title": "Claude still falls for old jailbreak exploits",
+    "description": "Claude still falls for old jailbreak exploits",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source_link": "https://news.ycombinator.com/item?id=50764475",
+    "engagement": "\ud83d\udc4d 137",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T18:03:19+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
+    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "description": "<p>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/\">Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</a> appeared first on <a hre...",
+    "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "source_link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T16:37:31+00:00"
+  },
+  {
+    "id": "hn-50762585",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "description": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "link": "https://an.dywa.ng/ecc.html",
+    "source_link": "https://news.ycombinator.com/item?id=50762585",
+    "engagement": "\ud83d\udc4d 491",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T16:00:11+00:00"
+  },
+  {
+    "id": "rss-HuggingFace Blog-0",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "description": "",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source_link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "engagement": "\ud83d\udce1 HuggingFace Blog",
+    "source": "HuggingFace Blog",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T15:30:06+00:00"
+  },
+  {
+    "id": "hn-50760716",
+    "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "description": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "source_link": "https://news.ycombinator.com/item?id=50760716",
+    "engagement": "\ud83d\udc4d 211",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T13:52:04+00:00"
+  },
+  {
+    "id": "hn-50760520",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "description": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "source_link": "https://news.ycombinator.com/item?id=50760520",
+    "engagement": "\ud83d\udc4d 480",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T13:35:38+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-0",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "source_link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T13:00:00+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
     "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
     "description": "<p>Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
@@ -11,40 +99,7 @@
     "published": "2026-12-04T08:17:08+00:00"
   },
   {
-    "id": "hn-50757517",
-    "title": "Intellectual Debt After Generative AI",
-    "description": "Intellectual Debt After Generative AI",
-    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "source_link": "https://news.ycombinator.com/item?id=50757517",
-    "engagement": "\ud83d\udc4d 144",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T07:24:44+00:00"
-  },
-  {
-    "id": "hn-50756365",
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "description": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "source_link": "https://news.ycombinator.com/item?id=50756365",
-    "engagement": "\ud83d\udc4d 200",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T04:14:12+00:00"
-  },
-  {
-    "id": "hn-50754860",
-    "title": "I quit big tech to build with AI",
-    "description": "I quit big tech to build with AI",
-    "link": "https://drawsolve.com/blog/building-with-ai",
-    "source_link": "https://news.ycombinator.com/item?id=50754860",
-    "engagement": "\ud83d\udc4d 588",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T00:55:48+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-1",
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -55,29 +110,7 @@
     "published": "2026-12-03T22:22:38+00:00"
   },
   {
-    "id": "rss-Ars Technica AI-0",
-    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-    "description": "\n                        Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.\n                    ",
-    "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "source_link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-    "engagement": "\ud83d\udce1 Ars Technica AI",
-    "source": "Ars Technica AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T21:38:30+00:00"
-  },
-  {
-    "id": "hn-50751970",
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "source_link": "https://news.ycombinator.com/item?id=50751970",
-    "engagement": "\ud83d\udc4d 333",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T20:30:54+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-2",
     "title": "The most important indicator in AI hasn\u2019t turned red yet",
     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
@@ -88,7 +121,7 @@
     "published": "2026-12-03T19:59:55+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-3",
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
@@ -97,17 +130,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-03T16:40:08+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-3",
-    "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
-    "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "source_link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T15:17:42+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-0",
@@ -132,18 +154,7 @@
     "published": "2026-12-03T14:00:00+00:00"
   },
   {
-    "id": "hn-50736151",
-    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "description": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-    "source_link": "https://news.ycombinator.com/item?id=50736151",
-    "engagement": "\ud83d\udc4d 222",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T21:04:24+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-2",
     "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
     "description": "<p>The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/\">The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving</a> appeared first on <a href=\"https://www.marktechpost.com\">Mar...",
     "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
@@ -220,7 +231,7 @@
     "published": "2026-11-30T16:40:30+00:00"
   },
   {
-    "id": "rss-HuggingFace Blog-0",
+    "id": "rss-HuggingFace Blog-1",
     "title": "AutoFA: Towards Targeted AI Improvement",
     "description": "",
     "link": "https://huggingface.co/blog/nvidia/autofa",
@@ -251,17 +262,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-11-30T13:00:00+00:00"
-  },
-  {
-    "id": "rss-HuggingFace Blog-1",
-    "title": "Edge AI in wonderland",
-    "description": "",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "source_link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "engagement": "\ud83d\udce1 HuggingFace Blog",
-    "source": "HuggingFace Blog",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-11-30T11:16:32+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-9",
