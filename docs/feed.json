@@ -1,6 +1,94 @@
 [
   {
+    "id": "rss-MarkTechPost-0",
+    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "description": "<p>Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "source_link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T08:17:08+00:00"
+  },
+  {
+    "id": "hn-50757517",
+    "title": "Intellectual Debt After Generative AI",
+    "description": "Intellectual Debt After Generative AI",
+    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "source_link": "https://news.ycombinator.com/item?id=50757517",
+    "engagement": "\ud83d\udc4d 144",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T07:24:44+00:00"
+  },
+  {
+    "id": "hn-50756365",
+    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "description": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "source_link": "https://news.ycombinator.com/item?id=50756365",
+    "engagement": "\ud83d\udc4d 200",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T04:14:12+00:00"
+  },
+  {
+    "id": "hn-50754860",
+    "title": "I quit big tech to build with AI",
+    "description": "I quit big tech to build with AI",
+    "link": "https://drawsolve.com/blog/building-with-ai",
+    "source_link": "https://news.ycombinator.com/item?id=50754860",
+    "engagement": "\ud83d\udc4d 588",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-04T00:55:48+00:00"
+  },
+  {
     "id": "rss-TechCrunch AI-0",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source_link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-03T22:22:38+00:00"
+  },
+  {
+    "id": "rss-Ars Technica AI-0",
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "description": "\n                        Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.\n                    ",
+    "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "source_link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-03T21:38:30+00:00"
+  },
+  {
+    "id": "hn-50751970",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "description": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "source_link": "https://news.ycombinator.com/item?id=50751970",
+    "engagement": "\ud83d\udc4d 333",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-03T20:30:54+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "The most important indicator in AI hasn\u2019t turned red yet",
+    "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source_link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-03T19:59:55+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-2",
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
@@ -11,7 +99,7 @@
     "published": "2026-12-03T16:40:08+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-3",
     "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
     "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
     "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
@@ -20,17 +108,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-03T15:17:42+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-2",
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "source_link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T14:20:33+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-0",
@@ -55,51 +132,18 @@
     "published": "2026-12-03T14:00:00+00:00"
   },
   {
-    "id": "hn-50742477",
-    "title": "Anatomy of an AI Kill Chain",
-    "description": "Anatomy of an AI Kill Chain",
-    "link": "https://ai-killchain.airwars.org",
-    "source_link": "https://news.ycombinator.com/item?id=50742477",
-    "engagement": "\ud83d\udc4d 463",
+    "id": "hn-50736151",
+    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "description": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "link": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "source_link": "https://news.ycombinator.com/item?id=50736151",
+    "engagement": "\ud83d\udc4d 222",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T08:18:38+00:00"
+    "published": "2026-12-02T21:04:24+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "source_link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-03T02:10:36+00:00"
-  },
-  {
-    "id": "hn-50736464",
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "description": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "source_link": "https://news.ycombinator.com/item?id=50736464",
-    "engagement": "\ud83d\udc4d 961",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T21:26:00+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-4",
-    "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-    "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "source_link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T20:46:53+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-0",
+    "id": "rss-MarkTechPost-1",
     "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
     "description": "<p>The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/\">The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving</a> appeared first on <a href=\"https://www.marktechpost.com\">Mar...",
     "link": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
@@ -108,39 +152,6 @@
     "source": "MarkTechPost",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-02T20:27:53+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-5",
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source_link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T19:29:16+00:00"
-  },
-  {
-    "id": "rss-Ars Technica AI-0",
-    "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-    "description": "\n                        Google's voice models are finally getting the Gemini 4 treatment. \n                    ",
-    "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "source_link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-    "engagement": "\ud83d\udce1 Ars Technica AI",
-    "source": "Ars Technica AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T19:21:36+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-6",
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "source_link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-02T17:02:00+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-2",
