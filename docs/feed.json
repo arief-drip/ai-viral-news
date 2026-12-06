@@ -1,28 +1,50 @@
 [
   {
-    "id": "hn-50780294",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "description": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "source_link": "https://news.ycombinator.com/item?id=50780294",
-    "engagement": "\ud83d\udc4d 83",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-06T02:30:00+00:00"
-  },
-  {
-    "id": "hn-50778976",
-    "title": "I gave Claude a $100 drone and some instructions",
-    "description": "I gave Claude a $100 drone and some instructions",
-    "link": "https://oleksgorpynich.com/blog/claude-drone",
-    "source_link": "https://news.ycombinator.com/item?id=50778976",
-    "engagement": "\ud83d\udc4d 227",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-05T23:13:03+00:00"
-  },
-  {
     "id": "rss-TechCrunch AI-0",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "source_link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-06T21:42:49+00:00"
+  },
+  {
+    "id": "hn-50785466",
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "description": "Mid-conversation system instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source_link": "https://news.ycombinator.com/item?id=50785466",
+    "engagement": "\ud83d\udc4d 73",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-06T17:08:35+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+    "description": "Even Pangram CEO Max Spero thinks that it\u2019s a mistake to treat the startup\u2019s AI detection tool as \u201cinfallible.\u201d",
+    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "source_link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-06T16:32:36+00:00"
+  },
+  {
+    "id": "hn-50783703",
+    "title": "LLM UI smells and how to avoid them",
+    "description": "LLM UI smells and how to avoid them",
+    "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "source_link": "https://news.ycombinator.com/item?id=50783703",
+    "engagement": "\ud83d\udc4d 549",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-06T13:36:11+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-2",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
     "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -33,7 +55,7 @@
     "published": "2026-12-05T20:22:40+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-3",
     "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
     "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -42,28 +64,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-05T18:51:03+00:00"
-  },
-  {
-    "id": "hn-50775641",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "description": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "source_link": "https://news.ycombinator.com/item?id=50775641",
-    "engagement": "\ud83d\udc4d 1,139",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-05T17:22:31+00:00"
-  },
-  {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "description": "Mistral Vibe: The coding agent for chonky codebases",
-    "link": "https://mistral.ai/products/vibe/",
-    "source_link": "https://news.ycombinator.com/item?id=50774578",
-    "engagement": "\ud83d\udc4d 434",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-05T15:38:36+00:00"
   },
   {
     "id": "rss-MarkTechPost-0",
@@ -77,7 +77,7 @@
     "published": "2026-12-05T15:18:20+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-4",
     "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
     "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -86,17 +86,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-05T00:14:47+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-3",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. ",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "source_link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T21:02:42+00:00"
   },
   {
     "id": "rss-Ars Technica AI-0",
@@ -132,17 +121,6 @@
     "published": "2026-12-04T15:30:06+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "source_link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T13:00:00+00:00"
-  },
-  {
     "id": "rss-MarkTechPost-2",
     "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
     "description": "<p>Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/\">Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
@@ -152,17 +130,6 @@
     "source": "MarkTechPost",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-04T08:17:08+00:00"
-  },
-  {
-    "id": "hn-50755200",
-    "title": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-    "description": "Stanford Lecture: Dr. Don Knuth \u2013 Claude and the Art of Computer Programming",
-    "link": "https://www.youtube.com/watch?v=-1AajkwngqM",
-    "source_link": "https://news.ycombinator.com/item?id=50755200",
-    "engagement": "\ud83d\udc4d 106",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-04T01:36:36+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-0",
