@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:42:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:21:33 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop</title>
       <link>https://jack-clark.net/2026/09/28/import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-an-outer-rsi-loop/</link>
@@ -165,7 +165,7 @@
       <link>https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/</link>
       <description>&lt;p&gt;&lt;p&gt;The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/"&gt;The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;Mar...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Wed, 02 Dec 2026 20:27:53 +0000</pubDate>
     </item>
@@ -186,28 +186,12 @@
       <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] The most important indicator in AI hasn’t turned red yet</title>
-      <link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link>
-      <description>&lt;p&gt;Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
-      <category>AI News</category>
-      <pubDate>Thu, 03 Dec 2026 19:59:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-      <description>&lt;p&gt;Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
-      <category>AI News</category>
-      <pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</title>
       <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
       <description>&lt;p&gt;&lt;p&gt;Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"&gt;Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Fri, 04 Dec 2026 08:17:08 +0000</pubDate>
     </item>
@@ -215,7 +199,7 @@
       <title>[📰] The biggest obstacle to runaway AI is paying for compute</title>
       <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
       <description>&lt;p&gt;A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
       <category>AI News</category>
       <pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
     </item>
@@ -232,7 +216,7 @@
       <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
       <description>&lt;p&gt;&lt;p&gt;Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"&gt;Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model&lt;/a&gt; appeared first on &lt;a hre...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
       <pubDate>Fri, 04 Dec 2026 16:37:31 +0000</pubDate>
     </item>
@@ -250,7 +234,7 @@
       <title>[📰] OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
       <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
       <description>&lt;p&gt;OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints. &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
       <category>AI News</category>
       <pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
     </item>
@@ -258,25 +242,74 @@
       <title>[📰] OpenAI’s annualized revenue reportedly hovers at $50B</title>
       <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
       <description>&lt;p&gt;Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
       <category>AI News</category>
       <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] My OpenAI Dot made a discovery without me asking</title>
-      <link>https://echo.ls/dots-cwc/</link>
-      <description>&lt;p&gt;My OpenAI Dot made a discovery without me asking&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 751&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50768834</guid>
+      <title>[📰] Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</title>
+      <link>https://kidger.site/thoughts/just-know-stuff/</link>
+      <description>&lt;p&gt;Just know stuff, or how to achieve success in a machine learning Ph.D (2023)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 90&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50773386</guid>
       <category>AI News</category>
-      <pubDate>Sat, 05 Dec 2026 00:32:42 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 13:36:57 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Claude refuses to share information on Dario Amodei's wife</title>
-      <link>https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/</link>
-      <description>&lt;p&gt;Claude refuses to share information on Dario Amodei's wife&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 116&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50773686</guid>
+      <title>[📰] AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</title>
+      <link>https://journals.sagepub.com/doi/10.1177/10949968261487442</link>
+      <description>&lt;p&gt;AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 109&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50773867</guid>
       <category>AI News</category>
-      <pubDate>Sat, 05 Dec 2026 14:04:26 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 14:23:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework</title>
+      <link>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</link>
+      <description>&lt;p&gt;&lt;p&gt;Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"&gt;Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTe...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 15:18:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Mistral Vibe: The coding agent for chonky codebases</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <description>&lt;p&gt;Mistral Vibe: The coding agent for chonky codebases&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 319&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50774578</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 15:38:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <description>&lt;p&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 878&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50775641</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <description>&lt;p&gt;YouTube stopped short of removing or fully demonetizing AI-generated music.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <description>&lt;p&gt;OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Brazil Sends Google the Bill for YouTube's Fake AI Doctors</title>
+      <link>https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/</link>
+      <description>&lt;p&gt;Brazil Sends Google the Bill for YouTube's Fake AI Doctors&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 149&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50777949</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 05 Dec 2026 21:20:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
