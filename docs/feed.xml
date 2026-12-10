@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:59:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:03:51 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -121,29 +121,11 @@
       <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</title>
-      <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
-      <description>&lt;p&gt;&lt;p&gt;Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/"&gt;Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
-      <category>AI News</category>
-      <pubDate>Fri, 04 Dec 2026 08:17:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Ash: a leading Physical AI model built for the edge</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 HuggingFace Blog&lt;/strong&gt; · 📍 HuggingFace Blog&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-HuggingFace Blog-0</guid>
-      <category>AI News</category>
-      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
       <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
       <description>&lt;p&gt;&lt;p&gt;Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"&gt;Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model&lt;/a&gt; appeared first on &lt;a hre...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
       <category>AI News</category>
       <pubDate>Fri, 04 Dec 2026 16:37:31 +0000</pubDate>
     </item>
@@ -152,7 +134,7 @@
       <link>https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/</link>
       <description>&lt;p&gt;&lt;p&gt;Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/"&gt;Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTe...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Sat, 05 Dec 2026 15:18:20 +0000</pubDate>
     </item>
@@ -171,6 +153,14 @@
       <guid isPermaLink="false">rss-Import AI (Jack Clark)-0</guid>
       <category>AI News</category>
       <pubDate>Mon, 07 Dec 2026 14:02:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] C# NATS: C# AI and distributed computing</title>
+      <link>https://github.com/nats-io/nats.net</link>
+      <description>&lt;p&gt;C# NATS: C# AI and distributed computing&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 53&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50797314</guid>
+      <category>AI News</category>
+      <pubDate>Mon, 07 Dec 2026 16:44:04 +0000</pubDate>
     </item>
     <item>
       <title>[📰] AI’s cryptography scare exposed a communication problem that isn’t going away</title>
@@ -194,7 +184,7 @@
       <description>&lt;p&gt;&lt;p&gt;Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/"&gt;Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Wed, 09 Dec 2026 11:34:21 +0000</pubDate>
     </item>
@@ -204,7 +194,7 @@
       <description>&lt;p&gt;&lt;p&gt;Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/"&gt;Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
       <pubDate>Wed, 09 Dec 2026 12:11:22 +0000</pubDate>
     </item>
@@ -217,76 +207,112 @@
       <pubDate>Wed, 09 Dec 2026 14:54:05 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Theta – A foundation model trained on neural network weights directly</title>
-      <link>https://weightspacelabs.ai/theta/</link>
-      <description>&lt;p&gt;Theta – A foundation model trained on neural network weights directly&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 486&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50823377</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 14:59:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
-      <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
-      <description>&lt;p&gt;ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-5</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 17:47:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-      <description>&lt;p&gt;The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 17:50:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
-      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <description>&lt;p&gt;Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 320&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50826435</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Claude’s new explore page will let you find artifacts created by your colleagues</title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <description>&lt;p&gt;Anthropic is also releasing a curated page of public artifacts.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] AI’s Jevons paradox may be losing steam</title>
-      <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
-      <description>&lt;p&gt;New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks. &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 20:04:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link>
-      <description>&lt;p&gt;How much water and electricity does AI use?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 175&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50828791</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 21:02:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] World Mechanics launches with $30 million to peer inside the AI that powers robots</title>
-      <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</link>
-      <description>&lt;p&gt;A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world. &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
-      <category>AI News</category>
-      <pubDate>Wed, 09 Dec 2026 21:17:22 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
       <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
       <description>&lt;p&gt;Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-5</guid>
       <category>AI News</category>
       <pubDate>Wed, 09 Dec 2026 22:19:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+      <description>&lt;p&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 HuggingFace Blog&lt;/strong&gt; · 📍 HuggingFace Blog&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-HuggingFace Blog-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
+      <link>https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/</link>
+      <description>&lt;p&gt;Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</title>
+      <link>https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/</link>
+      <description>&lt;p&gt;Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 171&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50835309</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 08:34:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <description>&lt;p&gt;Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Sunflower’s AI email app is designed to make your inbox a calmer place</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <description>&lt;p&gt;With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 15:20:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report</title>
+      <link>https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/</link>
+      <description>&lt;p&gt;&lt;p&gt;Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"&gt;AI Writes the Code. Who&amp;#8217;s Securing It? Findings from the 2026 State of AI in AppSec Report&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
+&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 15:32:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Does YC still accept non-AI startups since most of the hype is all about AI?</title>
+      <link>https://news.ycombinator.com/item?id=50840177</link>
+      <description>&lt;p&gt;Does YC still accept non-AI startups since most of the hype is all about AI?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 88&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50840177</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 16:14:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <description>&lt;p&gt;The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <description>&lt;p&gt;Gemini Transcribe 1&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 188&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50841026</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Gemini Notebook upgrade promises 93% fewer hallucinations</title>
+      <link>https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/</link>
+      <description>&lt;p&gt;
+                        Google's model upgrade promises faster and better answers in Gemini Notebook. 
+                    &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 Ars Technica AI&lt;/strong&gt; · 📍 Ars Technica AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-Ars Technica AI-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 17:25:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us</title>
+      <link>https://www.youtube.com/watch?v=claxN4oxDuY</link>
+      <description>&lt;p&gt;Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 52&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50841671</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 18:03:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <description>&lt;p&gt;You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
