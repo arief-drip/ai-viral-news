@@ -1,6 +1,61 @@
 [
   {
+    "id": "rss-TechCrunch AI-0",
+    "title": "Claude users\u2019 biggest request is AI safety",
+    "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source_link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-13T19:33:17+00:00"
+  },
+  {
+    "id": "hn-50879862",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "description": "AI is writing the equivalent of the public internet every 15 days",
+    "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "source_link": "https://news.ycombinator.com/item?id=50879862",
+    "engagement": "\ud83d\udc4d 360",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-13T19:06:06+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "source_link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-13T16:00:00+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-2",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source_link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-13T15:00:00+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
+    "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+    "description": "<p>LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/13/how-llms-are-trained/\">How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+    "source_link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-13T11:27:32+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
     "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
     "description": "<p>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/\">OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
@@ -11,7 +66,7 @@
     "published": "2026-12-13T03:17:46+00:00"
   },
   {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-2",
     "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
     "description": "<p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/\">Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
@@ -22,7 +77,18 @@
     "published": "2026-12-13T02:41:28+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-0",
+    "id": "hn-50869724",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "description": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "source_link": "https://news.ycombinator.com/item?id=50869724",
+    "engagement": "\ud83d\udc4d 449",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-12T21:18:38+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-3",
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
     "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -33,7 +99,7 @@
     "published": "2026-12-12T18:00:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-4",
     "title": "OpenAI reportedly sees major revenue slowdown",
     "description": "OpenAI reportedly missed most of its revenue targets in November.",
     "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
@@ -55,18 +121,7 @@
     "published": "2026-12-11T21:44:27+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "description": "U.S. officials are exploring \u201csoft nationalization\u201d of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley\u2019s most sought-after frontier AI researchers.",
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "source_link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-11T16:05:06+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-3",
     "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
     "description": "<p>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/\">Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding</a> appeared first on <a href=\"https://www.marktechpost.co...",
     "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
@@ -77,18 +132,7 @@
     "published": "2026-12-11T12:02:45+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "source_link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-11T07:41:20+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-4",
     "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
     "description": "<p>Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/\">Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
@@ -99,7 +143,7 @@
     "published": "2026-12-11T03:32:19+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-5",
     "title": "AI Writes the Code. Who\u2019s Securing It? Findings from the 2026 State of AI in AppSec Report",
     "description": "<p>Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/\">AI Writes the Code. Who&#8217;s Securing It? Findings from the 2026 State of AI in AppSec Report</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
