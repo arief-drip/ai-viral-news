@@ -1,6 +1,50 @@
 [
   {
+    "id": "rss-MIT Tech Review AI-0",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "description": "It\u2019s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source_link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "engagement": "\ud83d\udce1 MIT Tech Review AI",
+    "source": "MIT Tech Review AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-17T09:40:09+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
+    "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+    "description": "<p>TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/\">TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+    "source_link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-17T09:25:17+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
+    "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+    "description": "<p>Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/\">Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</...",
+    "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+    "source_link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-17T05:25:14+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-0",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "description": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source_link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-17T04:53:24+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-2",
     "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
     "description": "<p>We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/best-ai-decision-models/\">Best AI Decision Models in 2026: 10 Models Ranked and Compared</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
@@ -11,7 +55,7 @@
     "published": "2026-12-17T02:26:09+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-1",
     "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
     "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps. ",
     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -22,7 +66,7 @@
     "published": "2026-12-17T01:09:22+00:00"
   },
   {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-3",
     "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
     "description": "<p>Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/\">Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
@@ -33,7 +77,7 @@
     "published": "2026-12-17T01:08:19+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-2",
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices.",
     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -44,29 +88,18 @@
     "published": "2026-12-17T00:21:58+00:00"
   },
   {
-    "id": "hn-50927814",
-    "title": "I don't want your goddamn Claude output",
-    "description": "I don't want your goddamn Claude output",
-    "link": "https://news.ycombinator.com/item?id=50927814",
-    "source_link": "https://news.ycombinator.com/item?id=50927814",
-    "engagement": "\ud83d\udc4d 1,149",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-16T23:28:40+00:00"
-  },
-  {
     "id": "hn-50927560",
     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
     "description": "Show HN: I'm 80 and built a wisdom playground with AI",
     "link": "https://wisdomtable.ai/",
     "source_link": "https://news.ycombinator.com/item?id=50927560",
-    "engagement": "\ud83d\udc4d 168",
+    "engagement": "\ud83d\udc4d 312",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T23:02:25+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-3",
     "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
     "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -77,7 +110,7 @@
     "published": "2026-12-16T20:48:54+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-4",
     "title": "Muse arrives on Meta AI glasses in the US",
     "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
     "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
@@ -93,21 +126,10 @@
     "description": "Gemini Live 1 and Gemini Live Duplex 1",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
     "source_link": "https://news.ycombinator.com/item?id=50925298",
-    "engagement": "\ud83d\udc4d 254",
+    "engagement": "\ud83d\udc4d 322",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T20:07:25+00:00"
-  },
-  {
-    "id": "hn-50924467",
-    "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-    "description": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-    "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-    "source_link": "https://news.ycombinator.com/item?id=50924467",
-    "engagement": "\ud83d\udc4d 138",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-16T19:15:05+00:00"
   },
   {
     "id": "rss-Ars Technica AI-0",
@@ -121,7 +143,7 @@
     "published": "2026-12-16T18:47:34+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-5",
     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
     "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings. ",
     "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
@@ -143,7 +165,7 @@
     "published": "2026-12-16T17:49:10+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-6",
     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
     "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
     "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
@@ -159,7 +181,7 @@
     "description": "AI undermines decades of research on effective problem solving",
     "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
     "source_link": "https://news.ycombinator.com/item?id=50921804",
-    "engagement": "\ud83d\udc4d 407",
+    "engagement": "\ud83d\udc4d 524",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T16:23:17+00:00"
@@ -170,7 +192,7 @@
     "description": "Allstate has been attacked almost continuously by AI tools",
     "link": "https://www.allstate.com/serviceupdate",
     "source_link": "https://news.ycombinator.com/item?id=50921788",
-    "engagement": "\ud83d\udc4d 446",
+    "engagement": "\ud83d\udc4d 504",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T16:22:03+00:00"
@@ -181,24 +203,13 @@
     "description": "Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "source_link": "https://news.ycombinator.com/item?id=50921547",
-    "engagement": "\ud83d\udc4d 661",
+    "engagement": "\ud83d\udc4d 710",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T16:03:28+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-6",
-    "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
-    "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source_link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-16T15:54:58+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-4",
     "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
     "description": "<p>Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/\">Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
@@ -214,13 +225,13 @@
     "description": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
     "link": "https://github.com/saadkamal/opensky",
     "source_link": "https://news.ycombinator.com/item?id=50920909",
-    "engagement": "\ud83d\udc4d 457",
+    "engagement": "\ud83d\udc4d 526",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-16T15:19:06+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-0",
+    "id": "rss-MIT Tech Review AI-1",
     "title": "Modernizing enterprise infrastructure for AI",
     "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
     "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -231,7 +242,7 @@
     "published": "2026-12-16T13:30:00+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-1",
+    "id": "rss-MIT Tech Review AI-2",
     "title": "Making data security an advantage in the AI era",
     "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
     "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -253,7 +264,7 @@
     "published": "2026-12-16T12:15:53+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-5",
     "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
     "description": "<p>NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/\">NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
@@ -264,7 +275,7 @@
     "published": "2026-12-16T11:04:07+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-6",
     "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
     "description": "<p>Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/\">Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</...",
     "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
@@ -297,7 +308,7 @@
     "published": "2026-12-15T18:00:31+00:00"
   },
   {
-    "id": "rss-MarkTechPost-5",
+    "id": "rss-MarkTechPost-7",
     "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
     "description": "<p>OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/\">OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
@@ -308,7 +319,7 @@
     "published": "2026-12-15T11:01:02+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-2",
+    "id": "rss-MIT Tech Review AI-3",
     "title": "AI taught robots to think. Now they need to learn to move.",
     "description": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s own body. To understand why, look at&#8230;",
     "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -319,29 +330,7 @@
     "published": "2026-12-15T08:24:23+00:00"
   },
   {
-    "id": "rss-MarkTechPost-6",
-    "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-    "description": "<p>Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/\">Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost...",
-    "link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-    "source_link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-15T00:10:03+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-7",
-    "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-    "description": "<p>DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/\">DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-    "source_link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-14T18:23:33+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-3",
+    "id": "rss-MIT Tech Review AI-4",
     "title": "We might be easier to clone than we think",
     "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\u00a0sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
     "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -352,7 +341,7 @@
     "published": "2026-12-14T18:07:49+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-4",
+    "id": "rss-MIT Tech Review AI-5",
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
     "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -363,7 +352,7 @@
     "published": "2026-12-14T10:00:00+00:00"
   },
   {
-    "id": "rss-MIT Tech Review AI-5",
+    "id": "rss-MIT Tech Review AI-6",
     "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
     "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201cAI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, \u201cWhat 2026 Looks&#8230;",
     "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -372,17 +361,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-09T14:54:05+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-6",
-    "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
-    "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go\u2014says the model will help machines navigate the real world. Today\u2019s frontier models&#8230;",
-    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "source_link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "engagement": "\ud83d\udce1 MIT Tech Review AI",
-    "source": "MIT Tech Review AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-08T17:00:00+00:00"
   },
   {
     "id": "rss-Import AI (Jack Clark)-0",
