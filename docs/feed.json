@@ -1,5 +1,27 @@
 [
   {
+    "id": "rss-MarkTechPost-0",
+    "title": "Liquid AI\u2019s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall",
+    "description": "<p>Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3\u00d7 faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/\">Liquid AI&#8217;s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.<...",
+    "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+    "source_link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-19T09:26:59+00:00"
+  },
+  {
+    "id": "hn-50960304",
+    "title": "Expanding our safeguards on AI research",
+    "description": "Expanding our safeguards on AI research",
+    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "source_link": "https://news.ycombinator.com/item?id=50960304",
+    "engagement": "\ud83d\udc4d 516",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-19T01:45:19+00:00"
+  },
+  {
     "id": "rss-TechCrunch AI-0",
     "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
     "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -49,7 +71,7 @@
     "description": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
     "link": "https://github.com/V3sr/chonk.cpp",
     "source_link": "https://news.ycombinator.com/item?id=50956530",
-    "engagement": "\ud83d\udc4d 226",
+    "engagement": "\ud83d\udc4d 301",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-18T19:57:18+00:00"
@@ -60,7 +82,7 @@
     "description": "Gemini Helium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "source_link": "https://news.ycombinator.com/item?id=50953587",
-    "engagement": "\ud83d\udc4d 633",
+    "engagement": "\ud83d\udc4d 691",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-18T16:33:12+00:00"
@@ -71,7 +93,7 @@
     "description": "GPT\u2011Live\u20111.2 with full-duplex video",
     "link": "https://openai.com/index/introducing-gpt-live-1-2/",
     "source_link": "https://news.ycombinator.com/item?id=50953208",
-    "engagement": "\ud83d\udc4d 410",
+    "engagement": "\ud83d\udc4d 440",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-18T16:04:39+00:00"
@@ -88,7 +110,7 @@
     "published": "2026-12-18T16:00:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-0",
+    "id": "rss-MarkTechPost-1",
     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
     "description": "<p>Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/\">Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
@@ -99,18 +121,7 @@
     "published": "2026-12-18T11:58:44+00:00"
   },
   {
-    "id": "hn-50948647",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "description": "Lies, Damned Lies, and AI Benchmarks",
-    "link": "https://hamel.dev/blog/posts/benchmarks/",
-    "source_link": "https://news.ycombinator.com/item?id=50948647",
-    "engagement": "\ud83d\udc4d 497",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-18T08:44:07+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-2",
     "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
     "description": "<p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/\">Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
@@ -121,7 +132,7 @@
     "published": "2026-12-18T08:24:50+00:00"
   },
   {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-3",
     "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
     "description": "<p>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/\">CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
@@ -143,7 +154,7 @@
     "published": "2026-12-18T01:32:25+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-4",
     "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
     "description": "<p>Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. [&#8230;]</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/\">Perplexity Releases Hydra ...",
     "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
@@ -165,7 +176,7 @@
     "published": "2026-12-17T09:40:09+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-5",
     "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
     "description": "<p>TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/\">TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
@@ -176,7 +187,7 @@
     "published": "2026-12-17T09:25:17+00:00"
   },
   {
-    "id": "rss-MarkTechPost-5",
+    "id": "rss-MarkTechPost-6",
     "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
     "description": "<p>Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/\">Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</...",
     "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
@@ -187,7 +198,7 @@
     "published": "2026-12-17T05:25:14+00:00"
   },
   {
-    "id": "rss-MarkTechPost-6",
+    "id": "rss-MarkTechPost-7",
     "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
     "description": "<p>We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/best-ai-decision-models/\">Best AI Decision Models in 2026: 10 Models Ranked and Compared</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
@@ -196,17 +207,6 @@
     "source": "MarkTechPost",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-17T02:26:09+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-7",
-    "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-    "description": "<p>Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/\">Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-    "source_link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-17T01:08:19+00:00"
   },
   {
     "id": "rss-HuggingFace Blog-0",
