@@ -1,14 +1,25 @@
 [
   {
-    "id": "hn-50972351",
-    "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-    "description": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
-    "link": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-    "source_link": "https://news.ycombinator.com/item?id=50972351",
-    "engagement": "\ud83d\udc4d 70",
+    "id": "rss-MarkTechPost-0",
+    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "description": "<p>Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/\">Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "source_link": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-20T06:17:58+00:00"
+  },
+  {
+    "id": "hn-50972876",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "description": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+    "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "source_link": "https://news.ycombinator.com/item?id=50972876",
+    "engagement": "\ud83d\udc4d 388",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
-    "published": "2026-12-20T01:22:26+00:00"
+    "published": "2026-12-20T02:44:21+00:00"
   },
   {
     "id": "hn-50971112",
@@ -16,7 +27,7 @@
     "description": "Don't pay Claude API rates",
     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
     "source_link": "https://news.ycombinator.com/item?id=50971112",
-    "engagement": "\ud83d\udc4d 476",
+    "engagement": "\ud83d\udc4d 761",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-19T22:47:07+00:00"
@@ -44,7 +55,7 @@
     "published": "2026-12-19T20:05:57+00:00"
   },
   {
-    "id": "rss-MarkTechPost-0",
+    "id": "rss-MarkTechPost-1",
     "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
     "description": "<p>Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/\">Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
@@ -55,29 +66,18 @@
     "published": "2026-12-19T18:34:00+00:00"
   },
   {
-    "id": "hn-50967788",
-    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "description": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-    "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-    "source_link": "https://news.ycombinator.com/item?id=50967788",
-    "engagement": "\ud83d\udc4d 71",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-19T17:41:33+00:00"
-  },
-  {
     "id": "hn-50966598",
     "title": "MIT + NO CLAUDE License (MITNC-1.0)",
     "description": "MIT + NO CLAUDE License (MITNC-1.0)",
     "link": "https://github.com/the-shop/mitnc",
     "source_link": "https://news.ycombinator.com/item?id=50966598",
-    "engagement": "\ud83d\udc4d 1,716",
+    "engagement": "\ud83d\udc4d 1,899",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-19T16:14:51+00:00"
   },
   {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-2",
     "title": "Liquid AI\u2019s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall",
     "description": "<p>Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3\u00d7 faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/\">Liquid AI&#8217;s ParaTTT Trains 7.3\u00d7 Faster Than TTT-MLP With Stronger Recall</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.<...",
     "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
@@ -143,7 +143,7 @@
     "published": "2026-12-18T16:00:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-3",
     "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
     "description": "<p>Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/\">Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
@@ -154,7 +154,7 @@
     "published": "2026-12-18T11:58:44+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-4",
     "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
     "description": "<p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/\">Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
@@ -165,7 +165,7 @@
     "published": "2026-12-18T08:24:50+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-5",
     "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
     "description": "<p>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/\">CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
@@ -187,7 +187,7 @@
     "published": "2026-12-18T01:32:25+00:00"
   },
   {
-    "id": "rss-MarkTechPost-5",
+    "id": "rss-MarkTechPost-6",
     "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
     "description": "<p>Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. [&#8230;]</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/\">Perplexity Releases Hydra ...",
     "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
@@ -207,17 +207,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-17T09:40:09+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-6",
-    "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
-    "description": "<p>TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/\">TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-    "source_link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-17T09:25:17+00:00"
   },
   {
     "id": "rss-HuggingFace Blog-0",
