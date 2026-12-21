@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:16:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:23:35 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -153,16 +153,6 @@
       <pubDate>Thu, 17 Dec 2026 09:40:09 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
-      <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
-      <description>&lt;p&gt;&lt;p&gt;CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"&gt;CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-6</guid>
-      <category>AI News</category>
-      <pubDate>Fri, 18 Dec 2026 02:26:21 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
       <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
       <description>&lt;p&gt;&lt;p&gt;Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.&lt;/p&gt;
@@ -185,7 +175,7 @@
     <item>
       <title>[📰] Mistral 5 Architecture Notes</title>
       <link>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</link>
-      <description>&lt;p&gt;Mistral 5 Architecture Notes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 366&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Mistral 5 Architecture Notes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 495&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-50952276</guid>
       <category>AI News</category>
       <pubDate>Fri, 18 Dec 2026 14:51:24 +0000</pubDate>
@@ -297,7 +287,7 @@
     <item>
       <title>[📰] I got a live feed of everyone's Gemini chat titles</title>
       <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
-      <description>&lt;p&gt;I got a live feed of everyone's Gemini chat titles&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 537&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;I got a live feed of everyone's Gemini chat titles&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 787&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-50980867</guid>
       <category>AI News</category>
       <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
@@ -311,12 +301,12 @@
       <pubDate>Sun, 20 Dec 2026 21:48:42 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
-      <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
-      <description>&lt;p&gt;Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 148&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50983657</guid>
+      <title>[📰] Mixture-of-Loops Transformer</title>
+      <link>https://arxiv.org/abs/2611.34923</link>
+      <description>&lt;p&gt;Mixture-of-Loops Transformer&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 123&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50982646</guid>
       <category>AI News</category>
-      <pubDate>Mon, 21 Dec 2026 00:41:17 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:37:03 +0000</pubDate>
     </item>
     <item>
       <title>[📰] In India, astrology apps have overtaken dating apps, with a boost from AI</title>
@@ -327,20 +317,12 @@
       <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Anthropic to block Claude from being used to pretrain new AI models</title>
-      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-      <description>&lt;p&gt;Anthropic to block Claude from being used to pretrain new AI models&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 114&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50984048</guid>
+      <title>[📰] EY study finds AI value is lost where work hasn’t been redesigned</title>
+      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
+      <description>&lt;p&gt;EY study finds AI value is lost where work hasn’t been redesigned&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 279&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-50984235</guid>
       <category>AI News</category>
-      <pubDate>Mon, 21 Dec 2026 01:30:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] OpenAI halts AI experiment after agents begin pursuing own goals</title>
-      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
-      <description>&lt;p&gt;OpenAI halts AI experiment after agents begin pursuing own goals&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 61&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-50984133</guid>
-      <category>AI News</category>
-      <pubDate>Mon, 21 Dec 2026 01:45:19 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 01:58:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
