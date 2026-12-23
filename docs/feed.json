@@ -1,36 +1,69 @@
 [
   {
+    "id": "hn-51022963",
+    "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "description": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "link": "https://github.com/erfanzar/inferrex",
+    "source_link": "https://news.ycombinator.com/item?id=51022963",
+    "engagement": "\ud83d\udc4d 71",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T13:43:24+00:00"
+  },
+  {
+    "id": "hn-51022703",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "description": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "source_link": "https://news.ycombinator.com/item?id=51022703",
+    "engagement": "\ud83d\udc4d 127",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T13:19:20+00:00"
+  },
+  {
+    "id": "hn-51021542",
+    "title": "Ask HN: What is your experience with DeepSeek harness?",
+    "description": "Ask HN: What is your experience with DeepSeek harness?",
+    "link": "https://news.ycombinator.com/item?id=51021542",
+    "source_link": "https://news.ycombinator.com/item?id=51021542",
+    "engagement": "\ud83d\udc4d 88",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T11:29:39+00:00"
+  },
+  {
+    "id": "hn-51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "description": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "link": "https://news.ycombinator.com/item?id=51020354",
+    "source_link": "https://news.ycombinator.com/item?id=51020354",
+    "engagement": "\ud83d\udc4d 311",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T08:57:45+00:00"
+  },
+  {
+    "id": "hn-51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "description": "Tell HN: Claude Is Stopping My Everything",
+    "link": "https://news.ycombinator.com/item?id=51019938",
+    "source_link": "https://news.ycombinator.com/item?id=51019938",
+    "engagement": "\ud83d\udc4d 1,014",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T08:07:08+00:00"
+  },
+  {
     "id": "hn-51016411",
     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "description": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "link": "https://news.ycombinator.com/item?id=51016411",
     "source_link": "https://news.ycombinator.com/item?id=51016411",
-    "engagement": "\ud83d\udc4d 246",
+    "engagement": "\ud83d\udc4d 689",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-23T00:28:03+00:00"
-  },
-  {
-    "id": "hn-51015090",
-    "title": "An update on OpenAI's approach to safety cases",
-    "description": "An update on OpenAI's approach to safety cases",
-    "link": "https://openai.com/index/openai-safety-cases-update/",
-    "source_link": "https://news.ycombinator.com/item?id=51015090",
-    "engagement": "\ud83d\udc4d 64",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T22:40:46+00:00"
-  },
-  {
-    "id": "hn-51014479",
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "description": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "link": "https://mistral.ai/pricing/",
-    "source_link": "https://news.ycombinator.com/item?id=51014479",
-    "engagement": "\ud83d\udc4d 199",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T22:02:33+00:00"
   },
   {
     "id": "rss-TechCrunch AI-0",
@@ -55,17 +88,6 @@
     "published": "2026-12-22T20:43:51+00:00"
   },
   {
-    "id": "hn-51012173",
-    "title": "Google got Gemini back to the frontier",
-    "description": "Google got Gemini back to the frontier",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "source_link": "https://news.ycombinator.com/item?id=51012173",
-    "engagement": "\ud83d\udc4d 304",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T19:47:35+00:00"
-  },
-  {
     "id": "rss-TechCrunch AI-2",
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -75,17 +97,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-22T16:41:50+00:00"
-  },
-  {
-    "id": "hn-51008586",
-    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "description": "Mistral Discovery: Frontier AI in the hands of scientists",
-    "link": "https://mistral.ai/news/mistral-discovery/",
-    "source_link": "https://news.ycombinator.com/item?id=51008586",
-    "engagement": "\ud83d\udc4d 1,371",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T15:58:09+00:00"
   },
   {
     "id": "rss-TechCrunch AI-3",
