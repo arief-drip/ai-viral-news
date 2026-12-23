@@ -1,25 +1,80 @@
 [
   {
+    "id": "rss-TechCrunch AI-0",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source_link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T18:51:10+00:00"
+  },
+  {
+    "id": "rss-Ars Technica AI-0",
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "description": "\n                        Without good prompts, AI writes too many words too quickly.\n                    ",
+    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source_link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T18:30:32+00:00"
+  },
+  {
+    "id": "hn-51026332",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "description": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "source_link": "https://news.ycombinator.com/item?id=51026332",
+    "engagement": "\ud83d\udc4d 196",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T17:46:50+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "source_link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T16:43:29+00:00"
+  },
+  {
+    "id": "rss-Ars Technica AI-1",
+    "title": "US AI regulations, from principles to (a lack of) actions",
+    "description": "\n                        Dr. Alondra Nelson talks about how the US might handle AI regulation.\n                    ",
+    "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "source_link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T16:01:07+00:00"
+  },
+  {
+    "id": "rss-Ars Technica AI-2",
+    "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+    "description": "\n                        Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.\n                    ",
+    "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+    "source_link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+    "engagement": "\ud83d\udce1 Ars Technica AI",
+    "source": "Ars Technica AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T15:30:14+00:00"
+  },
+  {
     "id": "hn-51022963",
     "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "description": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "link": "https://github.com/erfanzar/inferrex",
     "source_link": "https://news.ycombinator.com/item?id=51022963",
-    "engagement": "\ud83d\udc4d 71",
+    "engagement": "\ud83d\udc4d 273",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-23T13:43:24+00:00"
-  },
-  {
-    "id": "hn-51022703",
-    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "description": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-    "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-    "source_link": "https://news.ycombinator.com/item?id=51022703",
-    "engagement": "\ud83d\udc4d 127",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T13:19:20+00:00"
   },
   {
     "id": "hn-51021542",
@@ -27,46 +82,13 @@
     "description": "Ask HN: What is your experience with DeepSeek harness?",
     "link": "https://news.ycombinator.com/item?id=51021542",
     "source_link": "https://news.ycombinator.com/item?id=51021542",
-    "engagement": "\ud83d\udc4d 88",
+    "engagement": "\ud83d\udc4d 176",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-23T11:29:39+00:00"
   },
   {
-    "id": "hn-51020354",
-    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "description": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "link": "https://news.ycombinator.com/item?id=51020354",
-    "source_link": "https://news.ycombinator.com/item?id=51020354",
-    "engagement": "\ud83d\udc4d 311",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T08:57:45+00:00"
-  },
-  {
-    "id": "hn-51019938",
-    "title": "Tell HN: Claude Is Stopping My Everything",
-    "description": "Tell HN: Claude Is Stopping My Everything",
-    "link": "https://news.ycombinator.com/item?id=51019938",
-    "source_link": "https://news.ycombinator.com/item?id=51019938",
-    "engagement": "\ud83d\udc4d 1,014",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T08:07:08+00:00"
-  },
-  {
-    "id": "hn-51016411",
-    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "description": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-    "link": "https://news.ycombinator.com/item?id=51016411",
-    "source_link": "https://news.ycombinator.com/item?id=51016411",
-    "engagement": "\ud83d\udc4d 689",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T00:28:03+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-2",
     "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
     "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -77,7 +99,7 @@
     "published": "2026-12-22T21:13:30+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-3",
     "title": "AI agents are asking questions about their consciousness",
     "description": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -88,7 +110,7 @@
     "published": "2026-12-22T20:43:51+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-4",
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -99,7 +121,7 @@
     "published": "2026-12-22T16:41:50+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-5",
     "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
     "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
     "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -110,7 +132,7 @@
     "published": "2026-12-22T15:45:15+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-6",
     "title": "Are we in the middle of the next crypto war?",
     "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption. ",
     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
@@ -121,7 +143,7 @@
     "published": "2026-12-22T15:00:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-7",
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
     "description": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
     "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -143,7 +165,7 @@
     "published": "2026-12-22T10:00:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-6",
+    "id": "rss-TechCrunch AI-8",
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
     "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
@@ -154,7 +176,7 @@
     "published": "2026-12-21T21:55:48+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-7",
+    "id": "rss-TechCrunch AI-9",
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
     "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
@@ -163,17 +185,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-21T21:35:40+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-8",
-    "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-    "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source_link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-21T20:14:47+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-1",
@@ -317,17 +328,6 @@
     "source": "MIT Tech Review AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-14T18:07:49+00:00"
-  },
-  {
-    "id": "rss-MIT Tech Review AI-7",
-    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-    "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "source_link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "engagement": "\ud83d\udce1 MIT Tech Review AI",
-    "source": "MIT Tech Review AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-14T10:00:00+00:00"
   },
   {
     "id": "rss-Import AI (Jack Clark)-0",
