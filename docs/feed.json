@@ -1,5 +1,38 @@
 [
   {
+    "id": "hn-51042083",
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "description": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "link": "https://github.com/openai/codex/issues/70477",
+    "source_link": "https://news.ycombinator.com/item?id=51042083",
+    "engagement": "\ud83d\udc4d 70",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-24T20:02:13+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-0",
+    "title": "Why tech made us feel insane this year",
+    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "source_link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-24T16:01:28+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source_link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-24T15:00:00+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
     "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
     "description": "<p>Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/\">Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
@@ -11,23 +44,12 @@
     "published": "2026-12-24T13:59:18+00:00"
   },
   {
-    "id": "hn-51036911",
-    "title": "OpenAI has banned composing music in Codex",
-    "description": "OpenAI has banned composing music in Codex",
-    "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-    "source_link": "https://news.ycombinator.com/item?id=51036911",
-    "engagement": "\ud83d\udc4d 140",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-24T12:47:51+00:00"
-  },
-  {
     "id": "hn-51036170",
     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "description": "Jensen Huang says Nvidia will now be a frontier AI model company",
     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
     "source_link": "https://news.ycombinator.com/item?id=51036170",
-    "engagement": "\ud83d\udc4d 488",
+    "engagement": "\ud83d\udc4d 964",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-24T11:33:09+00:00"
@@ -66,7 +88,7 @@
     "published": "2026-12-24T06:13:54+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-2",
     "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
     "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -77,7 +99,18 @@
     "published": "2026-12-23T22:19:38+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "hn-51027595",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "description": "Open-source AI backers are organizing for a Washington fight",
+    "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "source_link": "https://news.ycombinator.com/item?id=51027595",
+    "engagement": "\ud83d\udc4d 491",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-23T19:17:45+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-3",
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
     "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -99,7 +132,7 @@
     "published": "2026-12-23T18:30:32+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-4",
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
@@ -110,18 +143,7 @@
     "published": "2026-12-23T18:12:10+00:00"
   },
   {
-    "id": "hn-51026332",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "description": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-    "source_link": "https://news.ycombinator.com/item?id=51026332",
-    "engagement": "\ud83d\udc4d 468",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T17:46:50+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-5",
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -132,18 +154,7 @@
     "published": "2026-12-23T16:43:29+00:00"
   },
   {
-    "id": "hn-51022204",
-    "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "description": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-    "source_link": "https://news.ycombinator.com/item?id=51022204",
-    "engagement": "\ud83d\udc4d 109",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-23T12:35:09+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-6",
     "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
     "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",
     "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -154,7 +165,7 @@
     "published": "2026-12-22T21:13:30+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-7",
     "title": "AI agents are asking questions about their consciousness",
     "description": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -165,7 +176,7 @@
     "published": "2026-12-22T20:43:51+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-6",
+    "id": "rss-TechCrunch AI-8",
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -176,7 +187,7 @@
     "published": "2026-12-22T16:41:50+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-7",
+    "id": "rss-TechCrunch AI-9",
     "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
     "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
     "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -185,28 +196,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-22T15:45:15+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-8",
-    "title": "Are we in the middle of the next crypto war?",
-    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption. ",
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "source_link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T15:00:00+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-9",
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "description": "Meta\u2019s Muse faces an antitrust challenge in India just days after its debut.",
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "source_link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-22T13:33:18+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-1",
