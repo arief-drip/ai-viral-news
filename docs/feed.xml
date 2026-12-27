@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:35:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:50:58 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -129,31 +129,12 @@
       <pubDate>Thu, 17 Dec 2026 09:40:09 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
-      <link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
-      <description>&lt;p&gt;&lt;p&gt;Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/"&gt;Liquid AI&amp;#8217;s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-7</guid>
-      <category>AI News</category>
-      <pubDate>Sat, 19 Dec 2026 09:26:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
-      <link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
-      <description>&lt;p&gt;&lt;p&gt;Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"&gt;Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-6</guid>
-      <category>AI News</category>
-      <pubDate>Sat, 19 Dec 2026 18:34:00 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</title>
       <link>https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/</link>
       <description>&lt;p&gt;&lt;p&gt;Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"&gt;Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-6</guid>
       <category>AI News</category>
       <pubDate>Sun, 20 Dec 2026 06:17:58 +0000</pubDate>
     </item>
@@ -162,7 +143,7 @@
       <link>https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</link>
       <description>&lt;p&gt;&lt;p&gt;Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the [&amp;#8230;]&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/"&gt;Best AI Agent Frameworks...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
       <category>AI News</category>
       <pubDate>Sun, 20 Dec 2026 15:20:41 +0000</pubDate>
     </item>
@@ -230,7 +211,7 @@
       <description>&lt;p&gt;&lt;p&gt;OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"&gt;OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
       <category>AI News</category>
       <pubDate>Thu, 24 Dec 2026 06:13:54 +0000</pubDate>
     </item>
@@ -240,7 +221,7 @@
       <description>&lt;p&gt;&lt;p&gt;Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"&gt;Google Releases Gemini Helium: 1M Context at $1.50/$7.50&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Thu, 24 Dec 2026 06:45:15 +0000</pubDate>
     </item>
@@ -258,7 +239,7 @@
       <description>&lt;p&gt;&lt;p&gt;Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/"&gt;Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Thu, 24 Dec 2026 13:59:18 +0000</pubDate>
     </item>
@@ -300,14 +281,14 @@
       <description>&lt;p&gt;&lt;p&gt;A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/"&gt;From Decision Models to World Models: Top 20 AI Technologies of 2026&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
       <pubDate>Sat, 26 Dec 2026 11:16:24 +0000</pubDate>
     </item>
     <item>
       <title>[📰] Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
       <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <description>&lt;p&gt;Frontier AI arrives in laptop-sized open models approximately 11 months later&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 838&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Frontier AI arrives in laptop-sized open models approximately 11 months later&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 1,050&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-51062875</guid>
       <category>AI News</category>
       <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
@@ -327,6 +308,32 @@
       <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
       <category>AI News</category>
       <pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Intel GPU D270: Software Ready for Evolving AI Models</title>
+      <link>https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</link>
+      <description>&lt;p&gt;Intel GPU D270: Software Ready for Evolving AI Models&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 52&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51070459</guid>
+      <category>AI News</category>
+      <pubDate>Sun, 27 Dec 2026 04:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more</title>
+      <link>https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/</link>
+      <description>&lt;p&gt;&lt;p&gt;We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"&gt;Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
+&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <category>AI News</category>
+      <pubDate>Sun, 27 Dec 2026 06:28:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Japan's word of the year is 'gyurareru', a term for losing your job to AI</title>
+      <link>https://www.nippon.com/en/articles/-/58275</link>
+      <description>&lt;p&gt;Japan's word of the year is 'gyurareru', a term for losing your job to AI&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 78&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51072023</guid>
+      <category>AI News</category>
+      <pubDate>Sun, 27 Dec 2026 09:16:39 +0000</pubDate>
     </item>
   </channel>
 </rss>
