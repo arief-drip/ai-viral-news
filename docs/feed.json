@@ -1,5 +1,93 @@
 [
   {
+    "id": "rss-TechCrunch AI-0",
+    "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+    "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "source_link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T16:05:00+00:00"
+  },
+  {
+    "id": "hn-51105330",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "description": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "link": "https://github.com/simeronAI/marlin",
+    "source_link": "https://news.ycombinator.com/item?id=51105330",
+    "engagement": "\ud83d\udc4d 280",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T15:45:09+00:00"
+  },
+  {
+    "id": "rss-TechCrunch AI-1",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "source_link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T15:45:00+00:00"
+  },
+  {
+    "id": "hn-51104907",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "description": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "source_link": "https://news.ycombinator.com/item?id=51104907",
+    "engagement": "\ud83d\udc4d 142",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T15:18:47+00:00"
+  },
+  {
+    "id": "hn-51104148",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "description": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "source_link": "https://news.ycombinator.com/item?id=51104148",
+    "engagement": "\ud83d\udc4d 662",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T14:26:54+00:00"
+  },
+  {
+    "id": "hn-51104011",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "description": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "source_link": "https://news.ycombinator.com/item?id=51104011",
+    "engagement": "\ud83d\udc4d 1,104",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T14:16:35+00:00"
+  },
+  {
+    "id": "hn-51102198",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "description": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "source_link": "https://news.ycombinator.com/item?id=51102198",
+    "engagement": "\ud83d\udc4d 591",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T11:37:46+00:00"
+  },
+  {
+    "id": "hn-51101985",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "description": "Anthropic removes Claude feature that silently scanned your devices",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "source_link": "https://news.ycombinator.com/item?id=51101985",
+    "engagement": "\ud83d\udc4d 524",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T11:12:53+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
     "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
     "description": "<p>Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/\">Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTe...",
@@ -11,18 +99,7 @@
     "published": "2026-12-29T03:48:13+00:00"
   },
   {
-    "id": "hn-51097445",
-    "title": "Removing a fraud prevention test from Claude",
-    "description": "Removing a fraud prevention test from Claude",
-    "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-    "source_link": "https://news.ycombinator.com/item?id=51097445",
-    "engagement": "\ud83d\udc4d 758",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-29T01:18:53+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-2",
     "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
     "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -44,7 +121,7 @@
     "published": "2026-12-28T21:47:17+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-3",
     "title": "Can a word-guessing game keep AI under control?",
     "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -55,18 +132,7 @@
     "published": "2026-12-28T21:27:00+00:00"
   },
   {
-    "id": "hn-51093851",
-    "title": "Check if Claude Desktop's hidden device check ran on your computer",
-    "description": "Check if Claude Desktop's hidden device check ran on your computer",
-    "link": "https://github.com/LayoutXML/Umber-Finch-check",
-    "source_link": "https://news.ycombinator.com/item?id=51093851",
-    "engagement": "\ud83d\udc4d 995",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-28T20:36:56+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-4",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -75,17 +141,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-28T20:33:01+00:00"
-  },
-  {
-    "id": "hn-51093131",
-    "title": "The Mind of a DeepSeek Engineer",
-    "description": "The Mind of a DeepSeek Engineer",
-    "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "source_link": "https://news.ycombinator.com/item?id=51093131",
-    "engagement": "\ud83d\udc4d 679",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-28T19:51:59+00:00"
   },
   {
     "id": "rss-MarkTechPost-2",
@@ -132,7 +187,7 @@
     "published": "2026-12-27T21:30:22+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-5",
     "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
     "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -143,7 +198,7 @@
     "published": "2026-12-27T19:32:22+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-6",
     "title": "Asia-Pacific ends 2026 on high cyber alert",
     "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region.",
     "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
@@ -165,7 +220,7 @@
     "published": "2026-12-27T06:28:19+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-7",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "description": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -176,7 +231,7 @@
     "published": "2026-12-26T21:30:32+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-6",
+    "id": "rss-TechCrunch AI-8",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -196,28 +251,6 @@
     "source": "MarkTechPost",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-26T11:16:24+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-7",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "description": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "source_link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-25T23:25:29+00:00"
-  },
-  {
-    "id": "rss-TechCrunch AI-8",
-    "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
-    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "source_link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "engagement": "\ud83d\udce1 TechCrunch AI",
-    "source": "TechCrunch AI",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-24T22:32:42+00:00"
   },
   {
     "id": "rss-MarkTechPost-7",
