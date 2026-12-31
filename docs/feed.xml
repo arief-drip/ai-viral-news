@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:46:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:16:14 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -153,20 +153,10 @@
       <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] What Is MCP? How It Works, What It Costs and Where It Fails</title>
-      <link>https://www.marktechpost.com/2026/12/28/what-is-mcp/</link>
-      <description>&lt;p&gt;&lt;p&gt;MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/28/what-is-mcp/"&gt;What Is MCP? How It Works, What It Costs and Where It Fails&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
-&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
-      <category>AI News</category>
-      <pubDate>Mon, 28 Dec 2026 16:51:35 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
       <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
       <description>&lt;p&gt;As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-7</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-8</guid>
       <category>AI News</category>
       <pubDate>Mon, 28 Dec 2026 20:33:01 +0000</pubDate>
     </item>
@@ -174,7 +164,7 @@
       <title>[📰] Can a word-guessing game keep AI under control?</title>
       <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
       <description>&lt;p&gt;Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-6</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-7</guid>
       <category>AI News</category>
       <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
     </item>
@@ -183,7 +173,7 @@
       <link>https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</link>
       <description>&lt;p&gt;&lt;p&gt;A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/"&gt;What Is a Token Factory? How It Works, Costs and Limits&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
       <category>AI News</category>
       <pubDate>Mon, 28 Dec 2026 21:47:17 +0000</pubDate>
     </item>
@@ -191,7 +181,7 @@
       <title>[📰] AI’s gift to workers in 2027 could be more security holes to patch</title>
       <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
       <description>&lt;p&gt;AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-5</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-6</guid>
       <category>AI News</category>
       <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
     </item>
@@ -200,15 +190,23 @@
       <link>https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</link>
       <description>&lt;p&gt;&lt;p&gt;Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"&gt;Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTe...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
       <category>AI News</category>
       <pubDate>Tue, 29 Dec 2026 03:48:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
+      <link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</link>
+      <description>&lt;p&gt;Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 82&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51103500</guid>
+      <category>AI News</category>
+      <pubDate>Tue, 29 Dec 2026 13:33:18 +0000</pubDate>
     </item>
     <item>
       <title>[📰] AI will get cheaper to use, and pricier to build, in 2027</title>
       <link>https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/</link>
       <description>&lt;p&gt;AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-5</guid>
       <category>AI News</category>
       <pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
     </item>
@@ -216,7 +214,7 @@
       <title>[📰] Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
       <link>https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/</link>
       <description>&lt;p&gt;Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-4</guid>
       <category>AI News</category>
       <pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
     </item>
@@ -224,7 +222,7 @@
       <title>[📰] We dug, we pestered, we published: our favorite scoops of 2026</title>
       <link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/</link>
       <description>&lt;p&gt;Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-3</guid>
       <category>AI News</category>
       <pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
     </item>
@@ -232,7 +230,7 @@
       <title>[📰] Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
       <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
       <description>&lt;p&gt;If you think anything is private anymore, ask Alexandr Wang how his day is going.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-2</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
     </item>
@@ -242,7 +240,7 @@
       <description>&lt;p&gt;&lt;p&gt;An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/"&gt;What Is an Agent Harness? How It Works, What It Costs and Where It Fails&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 10:56:04 +0000</pubDate>
     </item>
@@ -250,7 +248,7 @@
       <title>[📰] How to get the AI pop-ups in your Google Docs to go away</title>
       <link>https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/</link>
       <description>&lt;p&gt;Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <guid isPermaLink="false">rss-TechCrunch AI-1</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 15:27:00 +0000</pubDate>
     </item>
@@ -260,22 +258,14 @@
       <description>&lt;p&gt;&lt;p&gt;SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"&gt;Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 18:15:29 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] California outlaws free AI tools that won't tag your pictures</title>
-      <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
-      <description>&lt;p&gt;California outlaws free AI tools that won't tag your pictures&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 112&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-51129875</guid>
-      <category>AI News</category>
-      <pubDate>Thu, 31 Dec 2026 08:00:01 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] Claude Sift Beacon Evidence</title>
       <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-      <description>&lt;p&gt;Claude Sift Beacon Evidence&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 375&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Claude Sift Beacon Evidence&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 1,274&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-51130170</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
@@ -283,7 +273,7 @@
     <item>
       <title>[📰] Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate</title>
       <link>https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</link>
-      <description>&lt;p&gt;Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 161&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 450&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-51130327</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 09:16:33 +0000</pubDate>
@@ -294,9 +284,51 @@
       <description>&lt;p&gt;&lt;p&gt;In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/"&gt;AI in 2027: What to Expect, and How We Got Here From 2020&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 10:33:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <description>&lt;p&gt;ChatGPT Desktop uploads local code with training and analytics off&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 979&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51133672</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
+      <link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/</link>
+      <description>&lt;p&gt;OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 189&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51133791</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 31 Dec 2026 15:09:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
+      <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
+      <description>&lt;p&gt;Claude sent plaintext chat titles to third-party tracker via cloaked subdomain&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 122&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51134890</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</title>
+      <link>https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/</link>
+      <description>&lt;p&gt;&lt;p&gt;Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"&gt;CMU&amp;#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
+&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 31 Dec 2026 17:58:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] The AI graveyard: a running list of projects and startups that didn’t make it</title>
+      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
+      <description>&lt;p&gt;From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-TechCrunch AI-0</guid>
+      <category>AI News</category>
+      <pubDate>Thu, 31 Dec 2026 18:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

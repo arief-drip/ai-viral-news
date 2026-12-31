@@ -1,6 +1,61 @@
 [
   {
+    "id": "rss-TechCrunch AI-0",
+    "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+    "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source_link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "engagement": "\ud83d\udce1 TechCrunch AI",
+    "source": "TechCrunch AI",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-31T18:30:00+00:00"
+  },
+  {
     "id": "rss-MarkTechPost-0",
+    "title": "CMU\u2019s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+    "description": "<p>Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/\">CMU&#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+    "source_link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-31T17:58:14+00:00"
+  },
+  {
+    "id": "hn-51134890",
+    "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+    "description": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+    "link": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+    "source_link": "https://news.ycombinator.com/item?id=51134890",
+    "engagement": "\ud83d\udc4d 122",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-31T16:22:24+00:00"
+  },
+  {
+    "id": "hn-51133791",
+    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "description": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "source_link": "https://news.ycombinator.com/item?id=51133791",
+    "engagement": "\ud83d\udc4d 189",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-31T15:09:24+00:00"
+  },
+  {
+    "id": "hn-51133672",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "description": "ChatGPT Desktop uploads local code with training and analytics off",
+    "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "source_link": "https://news.ycombinator.com/item?id=51133672",
+    "engagement": "\ud83d\udc4d 979",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-31T15:01:25+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
     "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
     "description": "<p>In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/31/ai-in-2027/\">AI in 2027: What to Expect, and How We Got Here From 2020</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
@@ -16,7 +71,7 @@
     "description": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
     "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
     "source_link": "https://news.ycombinator.com/item?id=51130327",
-    "engagement": "\ud83d\udc4d 161",
+    "engagement": "\ud83d\udc4d 450",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-31T09:16:33+00:00"
@@ -27,24 +82,13 @@
     "description": "Claude Sift Beacon Evidence",
     "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
     "source_link": "https://news.ycombinator.com/item?id=51130170",
-    "engagement": "\ud83d\udc4d 375",
+    "engagement": "\ud83d\udc4d 1,274",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-31T08:50:46+00:00"
   },
   {
-    "id": "hn-51129875",
-    "title": "California outlaws free AI tools that won't tag your pictures",
-    "description": "California outlaws free AI tools that won't tag your pictures",
-    "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-    "source_link": "https://news.ycombinator.com/item?id=51129875",
-    "engagement": "\ud83d\udc4d 112",
-    "source": "Hacker News",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-31T08:00:01+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-2",
     "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
     "description": "<p>SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/\">Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
@@ -55,7 +99,7 @@
     "published": "2026-12-30T18:15:29+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-0",
+    "id": "rss-TechCrunch AI-1",
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -66,7 +110,7 @@
     "published": "2026-12-30T15:27:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-3",
     "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
     "description": "<p>An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/\">What Is an Agent Harness? How It Works, What It Costs and Where It Fails</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
@@ -77,7 +121,7 @@
     "published": "2026-12-30T10:56:04+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-1",
+    "id": "rss-TechCrunch AI-2",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -88,7 +132,7 @@
     "published": "2026-12-30T00:02:26+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-2",
+    "id": "rss-TechCrunch AI-3",
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
     "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -99,7 +143,7 @@
     "published": "2026-12-29T23:23:56+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-3",
+    "id": "rss-TechCrunch AI-4",
     "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
     "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -110,7 +154,7 @@
     "published": "2026-12-29T16:05:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-4",
+    "id": "rss-TechCrunch AI-5",
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs\u2019 pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
@@ -121,7 +165,18 @@
     "published": "2026-12-29T15:45:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "hn-51103500",
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "description": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "source_link": "https://news.ycombinator.com/item?id=51103500",
+    "engagement": "\ud83d\udc4d 82",
+    "source": "Hacker News",
+    "icon": "\ud83d\udcf0",
+    "published": "2026-12-29T13:33:18+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-4",
     "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
     "description": "<p>Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/\">Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTe...",
     "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
@@ -132,7 +187,7 @@
     "published": "2026-12-29T03:48:13+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-5",
+    "id": "rss-TechCrunch AI-6",
     "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
     "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -143,7 +198,7 @@
     "published": "2026-12-28T22:30:28+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-5",
     "title": "What Is a Token Factory? How It Works, Costs and Limits",
     "description": "<p>A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/\">What Is a Token Factory? How It Works, Costs and Limits</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</...",
     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
@@ -154,7 +209,7 @@
     "published": "2026-12-28T21:47:17+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-6",
+    "id": "rss-TechCrunch AI-7",
     "title": "Can a word-guessing game keep AI under control?",
     "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
@@ -165,7 +220,7 @@
     "published": "2026-12-28T21:27:00+00:00"
   },
   {
-    "id": "rss-TechCrunch AI-7",
+    "id": "rss-TechCrunch AI-8",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -174,17 +229,6 @@
     "source": "TechCrunch AI",
     "icon": "\ud83d\udcf0",
     "published": "2026-12-28T20:33:01+00:00"
-  },
-  {
-    "id": "rss-MarkTechPost-5",
-    "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
-    "description": "<p>MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/28/what-is-mcp/\">What Is MCP? How It Works, What It Costs and Where It Fails</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
-    "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-    "source_link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-    "engagement": "\ud83d\udce1 MarkTechPost",
-    "source": "MarkTechPost",
-    "icon": "\ud83d\udcf0",
-    "published": "2026-12-28T16:51:35+00:00"
   },
   {
     "id": "rss-MIT Tech Review AI-0",
