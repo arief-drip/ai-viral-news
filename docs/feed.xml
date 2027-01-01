@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:59:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:35:52 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -153,38 +153,12 @@
       <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Can a word-guessing game keep AI under control?</title>
-      <link>https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/</link>
-      <description>&lt;p&gt;Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-TechCrunch AI-8</guid>
-      <category>AI News</category>
-      <pubDate>Mon, 28 Dec 2026 21:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] What Is a Token Factory? How It Works, Costs and Limits</title>
-      <link>https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/</link>
-      <description>&lt;p&gt;&lt;p&gt;A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/"&gt;What Is a Token Factory? How It Works, Costs and Limits&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
-      <category>AI News</category>
-      <pubDate>Mon, 28 Dec 2026 21:47:17 +0000</pubDate>
-    </item>
-    <item>
       <title>[📰] AI’s gift to workers in 2027 could be more security holes to patch</title>
       <link>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</link>
       <description>&lt;p&gt;AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 TechCrunch AI&lt;/strong&gt; · 📍 TechCrunch AI&lt;/p&gt;</description>
       <guid isPermaLink="false">rss-TechCrunch AI-7</guid>
       <category>AI News</category>
       <pubDate>Mon, 28 Dec 2026 22:30:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>[📰] Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon</title>
-      <link>https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/</link>
-      <description>&lt;p&gt;&lt;p&gt;Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/"&gt;Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTe...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
-      <category>AI News</category>
-      <pubDate>Tue, 29 Dec 2026 03:48:13 +0000</pubDate>
     </item>
     <item>
       <title>[📰] AI will get cheaper to use, and pricier to build, in 2027</title>
@@ -224,7 +198,7 @@
       <description>&lt;p&gt;&lt;p&gt;An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/"&gt;What Is an Agent Harness? How It Works, What It Costs and Where It Fails&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 10:56:04 +0000</pubDate>
     </item>
@@ -242,7 +216,7 @@
       <description>&lt;p&gt;&lt;p&gt;SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"&gt;Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 18:15:29 +0000</pubDate>
     </item>
@@ -252,7 +226,7 @@
       <description>&lt;p&gt;&lt;p&gt;In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/"&gt;AI in 2027: What to Expect, and How We Got Here From 2020&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 10:33:17 +0000</pubDate>
     </item>
@@ -262,7 +236,7 @@
       <description>&lt;p&gt;&lt;p&gt;Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"&gt;CMU&amp;#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 17:58:14 +0000</pubDate>
     </item>
@@ -283,12 +257,47 @@
       <pubDate>Thu, 31 Dec 2026 19:27:58 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Ask HN: Good alternatives to Claude?</title>
-      <link>https://news.ycombinator.com/item?id=51139409</link>
-      <description>&lt;p&gt;Ask HN: Good alternatives to Claude?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 396&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-51139409</guid>
+      <title>[📰] Physical AI’s big year came with warning signs of a possible slowdown</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <description>&lt;p&gt;
+                        Physical AI trends to watch are remaking work, war, and robotics supply chains.
+                    &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 Ars Technica AI&lt;/strong&gt; · 📍 Ars Technica AI&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-Ars Technica AI-0</guid>
       <category>AI News</category>
-      <pubDate>Thu, 31 Dec 2026 22:05:00 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] What Is a Distillation Attack? How It Works and Defenses</title>
+      <link>https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</link>
+      <description>&lt;p&gt;&lt;p&gt;A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"&gt;What Is a Distillation Attack? How It Works and Defenses&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <category>AI News</category>
+      <pubDate>Fri, 01 Jan 2027 12:28:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Ask HN: What career will you switch to when AI replaces developers?</title>
+      <link>https://news.ycombinator.com/item?id=51146328</link>
+      <description>&lt;p&gt;Ask HN: What career will you switch to when AI replaces developers?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 169&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51146328</guid>
+      <category>AI News</category>
+      <pubDate>Fri, 01 Jan 2027 13:04:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Silicon Valley's obsession with AI looks a lot like religion (2024)</title>
+      <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+      <description>&lt;p&gt;Silicon Valley's obsession with AI looks a lot like religion (2024)&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 358&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51147543</guid>
+      <category>AI News</category>
+      <pubDate>Fri, 01 Jan 2027 15:04:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] Newer Claude seems more willing to implement user tracking</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <description>&lt;p&gt;Newer Claude seems more willing to implement user tracking&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 129&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51148557</guid>
+      <category>AI News</category>
+      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
