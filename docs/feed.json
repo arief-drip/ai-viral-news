@@ -1,36 +1,47 @@
 [
   {
-    "id": "hn-51152038",
-    "title": "Detecting speech without AI in just 18 KiB of C",
-    "description": "Detecting speech without AI in just 18 KiB of C",
-    "link": "https://arxiv.org/abs/2612.49265",
-    "source_link": "https://news.ycombinator.com/item?id=51152038",
-    "engagement": "\ud83d\udc4d 240",
+    "id": "hn-51161766",
+    "title": "AI doesn't seem to have lifted productivity",
+    "description": "AI doesn't seem to have lifted productivity",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+    "source_link": "https://news.ycombinator.com/item?id=51161766",
+    "engagement": "\ud83d\udc4d 139",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
-    "published": "2027-01-01T20:54:03+00:00"
+    "published": "2027-01-02T16:32:42+00:00"
   },
   {
-    "id": "hn-51148557",
-    "title": "Newer Claude seems more willing to implement user tracking",
-    "description": "Newer Claude seems more willing to implement user tracking",
-    "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-    "source_link": "https://news.ycombinator.com/item?id=51148557",
-    "engagement": "\ud83d\udc4d 310",
-    "source": "Hacker News",
+    "id": "rss-MarkTechPost-0",
+    "title": "Best Real-Time Speech Translation APIs in 2027, Ranked",
+    "description": "<p>We rank 8 real-time speech translation APIs, including Gemini 4, Qwen3.8, Azure and OpenAI, on price per audio hour, latency and languages, and note who ran each accuracy test.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/\">Best Real-Time Speech Translation APIs in 2027, Ranked</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/",
+    "source_link": "https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
     "icon": "\ud83d\udcf0",
-    "published": "2027-01-01T16:38:30+00:00"
+    "published": "2027-01-02T15:18:48+00:00"
   },
   {
-    "id": "hn-51147905",
-    "title": "The frustrations of Show HN in the AI age",
-    "description": "The frustrations of Show HN in the AI age",
-    "link": "https://timjansen.id/p/feed/post/21",
-    "source_link": "https://news.ycombinator.com/item?id=51147905",
-    "engagement": "\ud83d\udc4d 397",
+    "id": "hn-51160796",
+    "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+    "description": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+    "source_link": "https://news.ycombinator.com/item?id=51160796",
+    "engagement": "\ud83d\udc4d 62",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
-    "published": "2027-01-01T15:42:20+00:00"
+    "published": "2027-01-02T15:07:19+00:00"
+  },
+  {
+    "id": "rss-MarkTechPost-1",
+    "title": "SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M",
+    "description": "<p>SpaceXSI released Grok 5 Beta, a 1.8T-parameter looped transformer for coding and knowledge work. It scores 60 on the Artificial Analysis Intelligence Index and lists at $2 input and $6 output per 1M tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/\">SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
+    "link": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/",
+    "source_link": "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/",
+    "engagement": "\ud83d\udce1 MarkTechPost",
+    "source": "MarkTechPost",
+    "icon": "\ud83d\udcf0",
+    "published": "2027-01-02T14:47:06+00:00"
   },
   {
     "id": "hn-51147014",
@@ -38,13 +49,13 @@
     "description": "Ask HN: What tools are you using to avoid AI lock in?",
     "link": "https://news.ycombinator.com/item?id=51147014",
     "source_link": "https://news.ycombinator.com/item?id=51147014",
-    "engagement": "\ud83d\udc4d 571",
+    "engagement": "\ud83d\udc4d 707",
     "source": "Hacker News",
     "icon": "\ud83d\udcf0",
     "published": "2027-01-01T14:12:19+00:00"
   },
   {
-    "id": "rss-MarkTechPost-0",
+    "id": "rss-MarkTechPost-2",
     "title": "What Is a Distillation Attack? How It Works and Defenses",
     "description": "<p>A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/\">What Is a Distillation Attack? How It Works and Defenses</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</...",
     "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
@@ -88,7 +99,7 @@
     "published": "2026-12-31T18:30:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-1",
+    "id": "rss-MarkTechPost-3",
     "title": "CMU\u2019s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
     "description": "<p>Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/\">CMU&#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
@@ -99,7 +110,7 @@
     "published": "2026-12-31T17:58:14+00:00"
   },
   {
-    "id": "rss-MarkTechPost-2",
+    "id": "rss-MarkTechPost-4",
     "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
     "description": "<p>In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/31/ai-in-2027/\">AI in 2027: What to Expect, and How We Got Here From 2020</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
@@ -110,7 +121,7 @@
     "published": "2026-12-31T10:33:17+00:00"
   },
   {
-    "id": "rss-MarkTechPost-3",
+    "id": "rss-MarkTechPost-5",
     "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
     "description": "<p>SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/\">Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
@@ -132,7 +143,7 @@
     "published": "2026-12-30T15:27:00+00:00"
   },
   {
-    "id": "rss-MarkTechPost-4",
+    "id": "rss-MarkTechPost-6",
     "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
     "description": "<p>An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/\">What Is an Agent Harness? How It Works, What It Costs and Where It Fails</a> appeared first on <a href=\"https://www.marktechpost.com\">MarkTechPost</a>.</p>\n",
     "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",

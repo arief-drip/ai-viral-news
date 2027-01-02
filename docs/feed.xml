@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>AI-Viral-News v1.0</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:59:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:43:18 +0000</lastBuildDate>
     <item>
       <title>[📰] Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy</title>
       <link>https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/</link>
@@ -198,7 +198,7 @@
       <description>&lt;p&gt;&lt;p&gt;An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/"&gt;What Is an Agent Harness? How It Works, What It Costs and Where It Fails&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-6</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 10:56:04 +0000</pubDate>
     </item>
@@ -216,7 +216,7 @@
       <description>&lt;p&gt;&lt;p&gt;SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"&gt;Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-5</guid>
       <category>AI News</category>
       <pubDate>Wed, 30 Dec 2026 18:15:29 +0000</pubDate>
     </item>
@@ -226,7 +226,7 @@
       <description>&lt;p&gt;&lt;p&gt;In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/"&gt;AI in 2027: What to Expect, and How We Got Here From 2020&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-4</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 10:33:17 +0000</pubDate>
     </item>
@@ -236,7 +236,7 @@
       <description>&lt;p&gt;&lt;p&gt;Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"&gt;CMU&amp;#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
 &lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-3</guid>
       <category>AI News</category>
       <pubDate>Thu, 31 Dec 2026 17:58:14 +0000</pubDate>
     </item>
@@ -271,41 +271,53 @@
       <link>https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/</link>
       <description>&lt;p&gt;&lt;p&gt;A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.&lt;/p&gt;
 &lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"&gt;What Is a Distillation Attack? How It Works and Defenses&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/...&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
-      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
+      <guid isPermaLink="false">rss-MarkTechPost-2</guid>
       <category>AI News</category>
       <pubDate>Fri, 01 Jan 2027 12:28:34 +0000</pubDate>
     </item>
     <item>
       <title>[📰] Ask HN: What tools are you using to avoid AI lock in?</title>
       <link>https://news.ycombinator.com/item?id=51147014</link>
-      <description>&lt;p&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 571&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <description>&lt;p&gt;Ask HN: What tools are you using to avoid AI lock in?&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 707&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
       <guid isPermaLink="false">hn-51147014</guid>
       <category>AI News</category>
       <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] The frustrations of Show HN in the AI age</title>
-      <link>https://timjansen.id/p/feed/post/21</link>
-      <description>&lt;p&gt;The frustrations of Show HN in the AI age&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 397&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-51147905</guid>
+      <title>[📰] SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M</title>
+      <link>https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/</link>
+      <description>&lt;p&gt;&lt;p&gt;SpaceXSI released Grok 5 Beta, a 1.8T-parameter looped transformer for coding and knowledge work. It scores 60 on the Artificial Analysis Intelligence Index and lists at $2 input and $6 output per 1M tokens.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/"&gt;SpaceXSI Releases Grok 5 Beta: 1.8T Looped Model at $2/$6 per 1M&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
+&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-1</guid>
       <category>AI News</category>
-      <pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 14:47:06 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Newer Claude seems more willing to implement user tracking</title>
-      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
-      <description>&lt;p&gt;Newer Claude seems more willing to implement user tracking&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 310&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-51148557</guid>
+      <title>[📰] Anthropic Apologizes for Sharing Claude Chat and Location Data</title>
+      <link>https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data</link>
+      <description>&lt;p&gt;Anthropic Apologizes for Sharing Claude Chat and Location Data&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 62&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51160796</guid>
       <category>AI News</category>
-      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 15:07:19 +0000</pubDate>
     </item>
     <item>
-      <title>[📰] Detecting speech without AI in just 18 KiB of C</title>
-      <link>https://arxiv.org/abs/2612.49265</link>
-      <description>&lt;p&gt;Detecting speech without AI in just 18 KiB of C&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 240&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
-      <guid isPermaLink="false">hn-51152038</guid>
+      <title>[📰] Best Real-Time Speech Translation APIs in 2027, Ranked</title>
+      <link>https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/</link>
+      <description>&lt;p&gt;&lt;p&gt;We rank 8 real-time speech translation APIs, including Gemini 4, Qwen3.8, Azure and OpenAI, on price per audio hour, latency and languages, and note who ran each accuracy test.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://www.marktechpost.com/2027/01/02/best-real-time-speech-translation-apis/"&gt;Best Real-Time Speech Translation APIs in 2027, Ranked&lt;/a&gt; appeared first on &lt;a href="https://www.marktechpost.com"&gt;MarkTechPost&lt;/a&gt;.&lt;/p&gt;
+&lt;/p&gt;&lt;p&gt;&lt;strong&gt;📡 MarkTechPost&lt;/strong&gt; · 📍 MarkTechPost&lt;/p&gt;</description>
+      <guid isPermaLink="false">rss-MarkTechPost-0</guid>
       <category>AI News</category>
-      <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 15:18:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>[📰] AI doesn't seem to have lifted productivity</title>
+      <link>https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity</link>
+      <description>&lt;p&gt;AI doesn't seem to have lifted productivity&lt;/p&gt;&lt;p&gt;&lt;strong&gt;👍 139&lt;/strong&gt; · 📍 Hacker News&lt;/p&gt;</description>
+      <guid isPermaLink="false">hn-51161766</guid>
+      <category>AI News</category>
+      <pubDate>Sat, 02 Jan 2027 16:32:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
